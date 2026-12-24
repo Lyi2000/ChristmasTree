@@ -1,0 +1,76 @@
+{
+  "theme": "classic",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 16
+  },
+  "photos": [
+    {
+      "src": "photos/photo-01.jpg",
+      "title": "第一次带你回老家，路途辛苦，还好你能安心靠在我怀里🤗"
+    },
+    {
+      "src": "photos/photo-02.jpg",
+      "title": "属于胡多多的限定造型，她好像一个小八嘎呀🍬"
+    },
+    {
+      "src": "photos/photo-03.jpg",
+      "title": "怀念在酒店，和你一边吃烧烤一边看电影的夜晚🥹"
+    },
+    {
+      "src": "photos/photo-04.jpg",
+      "title": "影片是风景，你才是我眼里最好的风景🥳"
+    },
+    {
+      "src": "photos/photo-05.jpg",
+      "title": "一起赴疯狂动物城的约会，牵住你的手，就不想放开🫶"
+    },
+    {
+      "src": "photos/photo-06.jpg",
+      "title": "捕捉到熟睡的噜噜，这一刻好治愈🧸"
+    },
+    {
+      "src": "photos/photo-07.jpg",
+      "title": "收藏这个晚风里，等候我的瞬间💫"
+    },
+    {
+      "src": "photos/photo-08.jpg",
+      "title": "同框的两位大美女，定格温柔的旧时光🥰"
+    },
+    {
+      "src": "photos/photo-09.jpg",
+      "title": "我们的小多多，也是藏在回忆里的温柔一员💌"
+    },
+    {
+      "src": "photos/photo-10.jpg",
+      "title": "亮晶晶的小狗眼，藏着旧时光里的可爱🌟"
+    },
+    {
+      "src": "photos/photo-11.jpg",
+      "title": "翻到这份蛋糕，想起当初满心欢喜为你准备的生日🧁"
+    },
+    {
+      "src": "photos/photo-12.jpg",
+      "title": "细碎积木拼成浪漫，藏着生日那天满满的偏爱💖"
+    },
+    {
+      "src": "photos/photo-13.jpg",
+      "title": "亲手卤好的鸭货，记得是你爱吃的味道🌷"
+    },
+    {
+      "src": "photos/photo-14.jpg",
+      "title": "生日的小眼镜，先分给调皮的胡多多凑热闹🐶"
+    },
+    {
+      "src": "photos/photo-15.jpg",
+      "title": "第一次带多多来家里，多多和米粒结伴奔跑，晚风、小狗，还有我们✨"
+    },
+    {
+      "src": "photos/photo-16.jpg",
+      "title": "调皮的胡多多，被轻轻拿捏的可爱瞬间🎄"
+    }
+  ],
+  "configVersion": "1798116314449",
+  "headline": "圣诞予你，岁岁欢喜",
+  "footerTagline": " "
+}
